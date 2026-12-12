@@ -1,0 +1,48 @@
+{
+  "name": "pumpfun-sniper-checker",
+  "version": "1.0.0",
+  "description": "See the first wallets that bought any pump.fun coin, in order: SOL paid, share of supply and how many slots after launch. Spot snipers and insiders. Powered by memecoinapi.com.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "pumpfun-sniper-checker": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "memecoin",
+    "solana",
+    "pumpfun",
+    "pump-fun",
+    "crypto",
+    "memecoin-api",
+    "solana-api",
+    "nodejs",
+    "cli",
+    "web3",
+    "sniper",
+    "sniper-checker",
+    "first-buyers",
+    "early-buyers",
+    "insider-wallets",
+    "memecoin-safety",
+    "pumpfun-api",
+    "smart-money"
+  ],
+  "homepage": "https://memecoinapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/pumpfun-sniper-checker.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
