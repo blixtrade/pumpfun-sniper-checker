@@ -1,0 +1,62 @@
+{
+  "routes": {
+    "/v1/memecoin/token/ABrJEpdra4jrzaVkY4BSHHkjuuoBCVDA2A5aT6fppump/first-buyers?limit=10": "first-buyers"
+  },
+  "args": {
+    "_": [
+      "ABrJEpdra4jrzaVkY4BSHHkjuuoBCVDA2A5aT6fppump"
+    ],
+    "limit": "10"
+  },
+  "fixtures": {
+    "first-buyers": {
+      "mint": "ABrJEpdra4jrzaVkY4BSHHkjuuoBCVDA2A5aT6fppump",
+      "creator": "9QmbBoivTRkE3w7k8FSsQW1VH6EKX4RymwPb4pJpL2a2",
+      "launch_slot": 475088248,
+      "first_buyers": [
+        {
+          "rank": 1,
+          "wallet": "9QmbBoivTRkE3w7k8FSsQW1VH6EKX4RymwPb4pJpL2a2",
+          "is_creator": true,
+          "sol": 0.0973,
+          "tokens": 3470075,
+          "pct_supply": 0.347,
+          "slots_after_launch": 0,
+          "slot": 475088248,
+          "at": "2026-11-28T20:29:13.000Z",
+          "signature": "5YhXyzicS8igX41KCWPDyN4fufnLCm3a6TwDSSPLib58TUZC5DaG9LH3AYigPF84kxfMguS8vBahjjTzBNvXoCce"
+        },
+        {
+          "rank": 2,
+          "wallet": "BwWK17cbHxwWBKZkUYvzxLcNQ1YVyaFezduWbtm2de6s",
+          "is_creator": false,
+          "sol": 0.0139,
+          "tokens": 491968,
+          "pct_supply": 0.0492,
+          "slots_after_launch": 3,
+          "slot": 475088251,
+          "at": "2026-11-28T20:29:13.000Z",
+          "signature": "27GVwxczXWL7h8NkfedUF35Mg2LM7pP5EEcyoGfzDoeHavxBTFEgJzMGVjPZGEWmeCw8L76PSEvGMHLjr8LPL8WA"
+        },
+        {
+          "rank": 3,
+          "wallet": "GWCeGoC4ktDLrBnRbFV5Nz2cBJbMXgEkkUCmr29rifpa",
+          "is_creator": false,
+          "sol": 0.0698,
+          "tokens": 2546250,
+          "pct_supply": 0.2546,
+          "slots_after_launch": 14,
+          "slot": 475088262,
+          "at": "2026-11-28T20:29:16.000Z",
+          "signature": "4BMuzn1xhvNwZAifJrbjKou4WC3mExLV6Bw1NjkdYDapqEnz7KNNCbRANNCP44PTdEMweEgFNfPtWXR9r9M8NDW7"
+        }
+      ],
+      "count": 10,
+      "complete": true,
+      "transactions_read": 48,
+      "transactions_unread": 0,
+      "reason": null,
+      "note": "In the order their first buy landed on the pump.fun curve; sol, tokens and pct_supply are that first buy. Read from the curve's own transactions, oldest first."
+    }
+  }
+}
