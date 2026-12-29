@@ -60,3 +60,15 @@ test('a bad address fails before any request', async () => {
   await assert.rejects(run({ ...cases[0].args, _: ['not-an-address', ...cases[0].args._.slice(1)] }), (e) => e.code === 'bad_address');
   assert.equal(calls.length, 0);
 });
+
+test('run validates --limit as an integer from 1 to 50 before any request (#3)', async () => {
+  for (const limit of ['0', '-1', '51', 'foo', '', '  ', '2.5', true]) {
+    calls = [];
+    await assert.rejects(run({ ...cases[0].args, limit }), /Invalid --limit value/);
+    assert.equal(calls.length, 0);
+  }
+  calls = [];
+  const out = await run({ ...cases[0].args, limit: '10' });
+  assert.ok(out.text.length > 0);
+  assert.ok(calls[0].url.includes('limit=10'));
+});
