@@ -28,6 +28,12 @@ export function view(d) {
 
 export async function run(args) {
   if (!args._[0]) throw new Error(USAGE);
-  const data = await firstBuyers(args._[0], { limit: Number(args.limit) || 20 });
+  let limit = 20;
+  if (args.limit !== undefined) {
+    const ok = typeof args.limit === 'number' ? Number.isInteger(args.limit) : typeof args.limit === 'string' && /^\d+$/.test(args.limit);
+    limit = Number(args.limit);
+    if (!ok || limit < 1 || limit > 50) throw new Error('Invalid --limit value "' + args.limit + '". Expected an integer from 1 to 50.\n' + USAGE);
+  }
+  const data = await firstBuyers(args._[0], { limit });
   return { data, text: view(data) };
 }
