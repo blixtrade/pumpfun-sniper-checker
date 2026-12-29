@@ -32,3 +32,12 @@ test('only qualifying buyers contribute to the supply total', () => {
   });
   assert.match(text, /1 of the first 3 buyers bought within 2 slots of launch \(0% of supply\)/);
 });
+
+test('view shows an empty-state message instead of an empty table (#4)', () => {
+  for (const first_buyers of [[], undefined]) {
+    const output = view({ mint: 'coin', creator: 'owner', first_buyers });
+    assert.match(output, /No early buyers recorded yet\./);
+    assert.doesNotMatch(output, /WALLET|SLOTS IN/);
+    assert.match(output, /0 of the first 0 buyers/);
+  }
+});
