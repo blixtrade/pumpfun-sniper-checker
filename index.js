@@ -16,7 +16,7 @@ export function view(d) {
     'Coin: ' + d.mint + '   creator: ' + d.creator,
     snipers.length + ' of the first ' + rows.length + ' buyers bought within 2 slots of launch (' + supply + ').',
     '',
-    table(rows, [
+    rows.length === 0 ? 'No early buyers recorded yet.' : table(rows, [
       ['#', (b) => b.rank],
       ['WALLET', (b) => (b.wallet ?? '-') + (b.is_creator ? ' (dev)' : '')],
       ['SOL', (b) => num(b.sol, 3)],
